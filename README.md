@@ -15,3 +15,25 @@ BoardGameGeek data will be used to support event organization and table configur
 The application will provide appropriate BoardGameGeek attribution and links to the original game pages.
 
 GameTables is currently under development. The screenshots included in this repository are design concepts illustrating the planned user experience.
+
+<h2>UI Design Preview</h2>
+
+<p>
+  The following mockup illustrates the planned user interface
+  and visual identity of GameTables.
+</p>
+
+<p align="center">
+  <img src="design-reference/00-master-reference.png"
+       alt="GameTables Mobile UI Concept"
+       width="400">
+</p>
+
+<p align="center">
+  <em>Mobile-first UI design concept – application under development.</em>
+</p>
+
+## Additional Documentation
+
+- [BoardGameGeek API Integration](docs/BGG-INTEGRATION.md)
+- [UI Design Concepts and Mockups](design-reference/)
